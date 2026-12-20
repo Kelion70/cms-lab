@@ -1,5 +1,0 @@
-Biały tekst na okładce		#ffffff	#536e52		ok. 5,64:1 
-Tekst na stronie		#1a1a1a	#ffffff		ok. 17,4:1
-Link i nagłówki usług		#0b5d7a	#ffffff		ok. 7,3:1
-Tekst przycisku na okładce 	#0b5d7a #ffffff		ok. 7,3:1
-Tekst w stopce			#ffffff	#1a1a1a		ok. 17,4:1
