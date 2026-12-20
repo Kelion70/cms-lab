@@ -54,12 +54,12 @@ Okładka ma nakładkę `#1a3e18` o kryciu 75% (`#1a3e18bf`) na białym tle. Kolo
 
 ## 6. Dostępność: audyt (szczegóły w `raport-dostepnosci.pdf`)
 
-| Narzędzie | Strona | Wynik przed | Wynik po |
+| Narzędzie | Strona | Wynik |
 |---|---|---|---|
-| Lighthouse (Accessibility) | główna | 100 | [uzupełnij] |
-| WAVE | główna | 0 błędów, 2 błędy kontrastu (fałszywy alarm), 6 alertów | [uzupełnij] |
-| WAVE | Kontakt | 0 błędów, 8 alertów (brak H1, fieldset bez legendy, 6 × „Possible heading”) | [uzupełnij] |
-| axe DevTools | główna | 0 problemów | [uzupełnij] |
+| Lighthouse (Accessibility) | główna | 100
+| WAVE | główna | 0 błędów, 2 błędy kontrastu (fałszywy alarm), 6 alertów
+| WAVE | Kontakt | 0 błędów, 8 alertów (brak H1, fieldset bez legendy, 6 × „Possible heading”) 
+| axe DevTools | główna | 0 problemów
 
 **Fałszywy alarm WAVE (kontrast 1:1):** WAVE nie uwzględnia przezroczystości nakładki okładki i porównuje biały tekst z białym tłem strony. Rzeczywisty kontrast to 5,64:1.
 
