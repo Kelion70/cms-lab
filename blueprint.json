@@ -1,0 +1,33 @@
+{
+  "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+  "landingPage": "/wp-admin/",
+  "preferredVersions": { "php": "8.3", "wp": "latest" },
+  "login": true,
+  "steps": [
+    { "step": "setSiteLanguage", "language": "pl_PL" },
+    {
+      "step": "installTheme",
+      "themeData": { "resource": "wordpress.org/themes", "slug": "twentytwentyfive" },
+      "options": { "activate": true }
+    },
+    {
+      "step": "installPlugin",
+      "pluginData": { "resource": "wordpress.org/plugins", "slug": "contact-form-7" }
+    },
+    {
+      "step": "setSiteOptions",
+      "options": {
+        "blogname": "Zielony Serwis Rowerowy",
+        "blogdescription": "Twój rower gotowy w 24 h",
+        "permalink_structure": "/%postname%/"
+      }
+    },
+    { "step": "wp-cli", "command": "wp post create --post_type=page --post_title='O nas' --post_status=publish" },
+    { "step": "wp-cli", "command": "wp post create --post_type=page --post_title='Oferta' --post_status=publish" },
+    { "step": "wp-cli", "command": "wp post create --post_type=page --post_title='Cennik' --post_status=publish" },
+    { "step": "wp-cli", "command": "wp post create --post_type=page --post_title='Aktualności' --post_status=publish" },
+    { "step": "wp-cli", "command": "wp post create --post_type=page --post_title='Kontakt' --post_status=publish" },
+    { "step": "wp-cli", "command": "wp post create --post_type=page --post_title='Polityka prywatności' --post_status=publish" },
+    { "step": "runPHP", "code": "<?php require '/wordpress/wp-load.php'; wp_delete_post(1, true);" }
+  ]
+}
